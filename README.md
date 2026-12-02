@@ -13,7 +13,7 @@ Branch principal: main
 
 1. VISÃO DO PROJETO
 
-O NEXO ACADEMIA será uma plataforma educacional multiplataforma destinada ao ensino, à capacitação profissional e ao desenvolvimento de habilidades.
+O NEXO ACADEMIA será uma plataforma educacional multiplataforma destinada ao ensino, à aprendizagem e ao desenvolvimento de habilidades.
 
 A plataforma deverá oferecer:
 
@@ -23,8 +23,7 @@ A plataforma deverá oferecer:
 - Idiomas.
 - Programação e desenvolvimento de software.
 - Tecnologia e inteligência artificial.
-- Formação técnica.
-- Formação profissional.
+- Ensino de conhecimentos técnicos e profissionais.
 - Enfermagem e conhecimentos de saúde.
 - Simulados, avaliações e exercícios.
 - Laboratórios de aprendizagem.
@@ -86,6 +85,29 @@ Swift| Aplicações Apple
 Bash| Automação e administração de sistemas
 
 Observação técnica: HTML é uma linguagem de marcação, CSS é uma linguagem de folhas de estilo e Flutter é um framework. Todos serão ensinados, mas classificados corretamente.
+
+2.2.1 Trilhas de aprendizagem das linguagens
+
+O laboratório ensinará as linguagens e tecnologias abaixo de forma progressiva, começando pelos fundamentos e avançando para aplicações práticas. Python terá uma trilha inicial em nível iniciante e será uma das prioridades do laboratório.
+
+- Python — nível iniciante: lógica de programação, automação, inteligência artificial, análise de dados e desenvolvimento de aplicações.
+- HTML, CSS e JavaScript: criação de sites, PWAs, interfaces, aplicativos web e sistemas.
+- Java: aplicativos Android, sistemas empresariais e programação orientada a objetos.
+- Kotlin: desenvolvimento Android moderno.
+- C e C++: sistemas, desempenho, jogos e motores de processamento.
+- SQL: bancos de dados, consultas, organização e gerenciamento de informações.
+- Dart e Flutter: desenvolvimento de aplicativos multiplataforma para Android, iOS e web.
+- PHP: sistemas web, APIs e aplicações conectadas a bancos de dados.
+- Rust: sistemas seguros, ferramentas e aplicações de alto desempenho.
+- TypeScript: aplicações JavaScript com tipagem estática e projetos de maior escala.
+- C#: aplicações, ferramentas e desenvolvimento de software.
+- Go: serviços, ferramentas e sistemas distribuídos.
+- Ruby: desenvolvimento web e automação.
+- Swift: desenvolvimento de aplicativos para plataformas Apple.
+- Bash: automação de tarefas e administração de sistemas.
+
+A sequência didática poderá ser ajustada conforme os pré-requisitos de cada trilha. A presença de uma linguagem no catálogo não significa que seu ambiente de execução já esteja implementado.
+
 
 2.3 Ordem de implementação do laboratório
 
@@ -257,7 +279,6 @@ O conteúdo deverá ser educativo e apresentar suas fontes e data de atualizaç�
 4. ENFERMAGEM E SAÚDE
 
 Esta será uma das áreas prioritárias do catálogo.
-
 4.1 Enfermagem
 
 - Introdução à enfermagem.
@@ -329,7 +350,7 @@ A plataforma não poderá apresentar um curso digital como substituto de estági
 
 ---
 
-5. CURSOS TÉCNICOS
+5. CONHECIMENTOS TÉCNICOS
 
 5.1 Eletricidade e eletrônica
 
@@ -517,7 +538,6 @@ Cada curso deverá indicar:
 - Download necessário.
 - Tamanho do pacote.
 - Última atualização.
-
 O modo avião deverá ser utilizado nos testes de aceitação offline.
 
 ---
@@ -692,7 +712,7 @@ FASE 6 — Enfermagem e saúde
 
 Conclusão: módulos educacionais revisados e identificados quanto à finalidade e às limitações profissionais.
 
-FASE 7 — Formação técnica e profissional
+FASE 7 — Ensino de conhecimentos técnicos e profissionais
 
 - [ ] Eletricidade.
 - [ ] Eletrônica.
@@ -707,7 +727,7 @@ FASE 7 — Formação técnica e profissional
 - [ ] Jardinagem.
 - [ ] Cuidados pessoais.
 
-Conclusão: catálogo profissional organizado e primeiras trilhas disponíveis.
+Conclusão: catálogo de conhecimentos técnicos e profissionais organizado e primeiras trilhas de aprendizagem disponíveis.
 
 FASE 8 — IA local
 
@@ -839,8 +859,8 @@ Este documento é a referência principal do projeto.
 Quando uma nova conversa for iniciada, o responsável deverá:
 
 1. Abrir o repositório NEXO-ACADEMIA.
-2. Ler integralmente PLANO-MESTRE.md.
-3. Consultar README.md.
+2. Ler integralmente README.md e os demais documentos de planejamento existentes.
+3. Conferir se há um PLANO-MESTRE.md separado; não presumir que ele existe.
 4. Conferir os arquivos realmente existentes.
 5. Conferir os commits da branch main.
 6. Identificar a última fase concluída.
@@ -869,7 +889,8 @@ Ao finalizar cada etapa, atualizar:
 16. ESTADO INICIAL DO PROJETO
 
 Item| Estado
-Nome definido| Planejado
-Repositório| Aguardando criação
-Documento mestre| Preparado
-Arquitetura| Planeja
+Nome definido| Definido
+Repositório| Criado na branch main
+Documento de planejamento| Registrado no README.md
+Aplicativo| Ainda não implementado
+Arquitetura| Em planejamento
