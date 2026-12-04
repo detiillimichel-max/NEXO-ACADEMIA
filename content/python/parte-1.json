@@ -1,0 +1,687 @@
+{
+  "course": "Python para iniciantes",
+  "part": "Parte 1",
+  "description": "Primeiros 100 comandos organizados em dez aulas, seguindo o material fornecido pelo estudante.",
+  "lessons": [
+    {
+      "title": "Mostrar e guardar",
+      "range": "Comandos 1–10",
+      "intro": "Nesta aula você aprende a mostrar informações na tela e guardar valores em variáveis.",
+      "explanation": "print() mostra informações. Uma variável guarda um valor para ser usado depois. Textos ficam entre aspas; números podem ser guardados diretamente. True representa verdadeiro e None representa ausência de valor.",
+      "commands": [
+        {
+          "n": 1,
+          "code": "print(\"Oi\")",
+          "description": "mostra um texto"
+        },
+        {
+          "n": 2,
+          "code": "print(10)",
+          "description": "mostra um número"
+        },
+        {
+          "n": 3,
+          "code": "print(\"Oi\", \"Ana\")",
+          "description": "mostra duas coisas"
+        },
+        {
+          "n": 4,
+          "code": "print()",
+          "description": "pula uma linha"
+        },
+        {
+          "n": 5,
+          "code": "nome = \"Ana\"",
+          "description": "guarda um texto"
+        },
+        {
+          "n": 6,
+          "code": "idade = 20",
+          "description": "guarda um número inteiro"
+        },
+        {
+          "n": 7,
+          "code": "preco = 9.5",
+          "description": "guarda um número com casas decimais; use ponto"
+        },
+        {
+          "n": 8,
+          "code": "ativo = True",
+          "description": "guarda o valor verdadeiro"
+        },
+        {
+          "n": 9,
+          "code": "vazio = None",
+          "description": "guarda a ausência de valor (\"nada\")"
+        },
+        {
+          "n": 10,
+          "code": "a, b = 1, 2",
+          "description": "guarda dois valores de uma vez"
+        }
+      ],
+      "exercise": {
+        "question": "Qual comando mostra a palavra Oi na tela?",
+        "options": [
+          "nome = \"Oi\"",
+          "print(\"Oi\")",
+          "input(\"Oi\")"
+        ],
+        "correct": 1,
+        "explanation": "print(\"Oi\") exibe o texto Oi. Atribuir nome = \"Oi\" apenas guarda o texto."
+      }
+    },
+    {
+      "title": "Contas",
+      "range": "Comandos 11–20",
+      "intro": "Agora vamos usar Python como uma calculadora e atualizar valores guardados.",
+      "explanation": "Os operadores +, -, * e / fazem as quatro operações. // retorna a divisão inteira, % retorna o resto e ** calcula potência. += e -= atualizam o valor de uma variável.",
+      "commands": [
+        {
+          "n": 11,
+          "code": "print(5 + 2)",
+          "description": "soma"
+        },
+        {
+          "n": 12,
+          "code": "print(5 - 2)",
+          "description": "subtrai"
+        },
+        {
+          "n": 13,
+          "code": "print(5 * 2)",
+          "description": "multiplica"
+        },
+        {
+          "n": 14,
+          "code": "print(5 / 2)",
+          "description": "divide"
+        },
+        {
+          "n": 15,
+          "code": "print(5 // 2)",
+          "description": "divide e fica com a parte inteira"
+        },
+        {
+          "n": 16,
+          "code": "print(5 % 2)",
+          "description": "mostra o resto da divisão"
+        },
+        {
+          "n": 17,
+          "code": "print(5 ** 2)",
+          "description": "calcula potência"
+        },
+        {
+          "n": 18,
+          "code": "total = 10",
+          "description": "começa um total"
+        },
+        {
+          "n": 19,
+          "code": "total += 5",
+          "description": "aumenta o total em 5"
+        },
+        {
+          "n": 20,
+          "code": "total -= 3",
+          "description": "diminui o total em 3"
+        }
+      ],
+      "exercise": {
+        "question": "Qual operador calcula o resto de uma divisão?",
+        "options": [
+          "//",
+          "%",
+          "**"
+        ],
+        "correct": 1,
+        "explanation": "O operador % devolve o resto. Em 5 % 2, o resultado é 1."
+      }
+    },
+    {
+      "title": "Tipos e números",
+      "range": "Comandos 21–30",
+      "intro": "Nesta aula você vai converter valores, descobrir tipos e trabalhar com conjuntos de números.",
+      "explanation": "int(), float(), str() e bool() convertem valores. type() informa o tipo. abs(), round(), max(), min() e sum() ajudam a trabalhar com números.",
+      "commands": [
+        {
+          "n": 21,
+          "code": "int(\"7\")",
+          "description": "converte para inteiro"
+        },
+        {
+          "n": 22,
+          "code": "float(\"7.5\")",
+          "description": "converte para número decimal com ponto"
+        },
+        {
+          "n": 23,
+          "code": "str(7)",
+          "description": "converte para texto"
+        },
+        {
+          "n": 24,
+          "code": "bool(1)",
+          "description": "converte para verdadeiro ou falso"
+        },
+        {
+          "n": 25,
+          "code": "type(7)",
+          "description": "informa o tipo do valor"
+        },
+        {
+          "n": 26,
+          "code": "abs(-8)",
+          "description": "retira o sinal negativo"
+        },
+        {
+          "n": 27,
+          "code": "round(3.7)",
+          "description": "arredonda"
+        },
+        {
+          "n": 28,
+          "code": "max(3, 9, 5)",
+          "description": "retorna o maior"
+        },
+        {
+          "n": 29,
+          "code": "min(3, 9, 5)",
+          "description": "retorna o menor"
+        },
+        {
+          "n": 30,
+          "code": "sum([1, 2, 3])",
+          "description": "soma os itens"
+        }
+      ],
+      "exercise": {
+        "question": "Qual função converte o texto \"7\" para um número inteiro?",
+        "options": [
+          "str()",
+          "int()",
+          "float()"
+        ],
+        "correct": 1,
+        "explanation": "int(\"7\") transforma o texto 7 no número inteiro 7."
+      }
+    },
+    {
+      "title": "Textos",
+      "range": "Comandos 31–45",
+      "intro": "Vamos guardar, limpar, transformar, dividir e consultar textos.",
+      "explanation": "Textos são strings. Métodos como strip(), upper(), lower(), title(), replace() e split() transformam textos. Índices acessam caracteres e f-strings inserem variáveis em frases.",
+      "commands": [
+        {
+          "n": 31,
+          "code": "t = \" Vidas Secas \"",
+          "description": "guarda um texto com espaços nas pontas"
+        },
+        {
+          "n": 32,
+          "code": "t.strip()",
+          "description": "remove espaços das pontas"
+        },
+        {
+          "n": 33,
+          "code": "t.upper()",
+          "description": "transforma em maiúsculas"
+        },
+        {
+          "n": 34,
+          "code": "t.lower()",
+          "description": "transforma em minúsculas"
+        },
+        {
+          "n": 35,
+          "code": "t = t.strip()",
+          "description": "guarda novamente o texto sem espaços nas pontas"
+        },
+        {
+          "n": 36,
+          "code": "t.title()",
+          "description": "coloca iniciais em maiúsculas"
+        },
+        {
+          "n": 37,
+          "code": "t.replace(\"a\", \"o\")",
+          "description": "troca ocorrências de uma letra"
+        },
+        {
+          "n": 38,
+          "code": "t.split()",
+          "description": "separa o texto em palavras"
+        },
+        {
+          "n": 39,
+          "code": "\"-\".join([\"a\", \"b\"])",
+          "description": "junta textos usando um traço"
+        },
+        {
+          "n": 40,
+          "code": "len(t)",
+          "description": "conta caracteres"
+        },
+        {
+          "n": 41,
+          "code": "t[0]",
+          "description": "acessa o primeiro caractere"
+        },
+        {
+          "n": 42,
+          "code": "t[-1]",
+          "description": "acessa o último caractere"
+        },
+        {
+          "n": 43,
+          "code": "t[0:5]",
+          "description": "acessa um trecho"
+        },
+        {
+          "n": 44,
+          "code": "t.count(\"a\")",
+          "description": "conta quantas vezes aparece"
+        },
+        {
+          "n": 45,
+          "code": "f\"Filme: {t}\"",
+          "description": "insere o valor da variável no texto"
+        }
+      ],
+      "exercise": {
+        "question": "Qual método remove espaços do começo e do fim de um texto?",
+        "options": [
+          "split()",
+          "strip()",
+          "upper()"
+        ],
+        "correct": 1,
+        "explanation": "strip() remove espaços em branco das duas extremidades do texto."
+      }
+    },
+    {
+      "title": "Perguntas e comparações",
+      "range": "Comandos 46–55",
+      "intro": "O programa pode perguntar informações ao usuário e comparar respostas.",
+      "explanation": "input() recebe texto digitado. int(input()) converte a resposta para inteiro. Comparações retornam True ou False. and exige que as duas condições sejam verdadeiras; or exige pelo menos uma.",
+      "commands": [
+        {
+          "n": 46,
+          "code": "nome = input(\"Nome? \")",
+          "description": "pergunta e guarda um texto"
+        },
+        {
+          "n": 47,
+          "code": "n = int(input(\"Número? \"))",
+          "description": "pergunta e converte a resposta para inteiro"
+        },
+        {
+          "n": 48,
+          "code": "n == 10",
+          "description": "verifica igualdade"
+        },
+        {
+          "n": 49,
+          "code": "n != 10",
+          "description": "verifica diferença"
+        },
+        {
+          "n": 50,
+          "code": "n > 10",
+          "description": "verifica se é maior"
+        },
+        {
+          "n": 51,
+          "code": "n < 10",
+          "description": "verifica se é menor"
+        },
+        {
+          "n": 52,
+          "code": "n >= 10",
+          "description": "verifica se é maior ou igual"
+        },
+        {
+          "n": 53,
+          "code": "n <= 10",
+          "description": "verifica se é menor ou igual"
+        },
+        {
+          "n": 54,
+          "code": "n > 0 and n < 100",
+          "description": "verifica se as duas condições são verdadeiras"
+        },
+        {
+          "n": 55,
+          "code": "n == 1 or n == 2",
+          "description": "verifica se pelo menos uma condição é verdadeira"
+        }
+      ],
+      "exercise": {
+        "question": "Qual operador verifica se duas condições precisam ser verdadeiras ao mesmo tempo?",
+        "options": [
+          "or",
+          "and",
+          "!="
+        ],
+        "correct": 1,
+        "explanation": "and só resulta em True quando as duas condições são verdadeiras."
+      }
+    },
+    {
+      "title": "Decisões",
+      "range": "Comandos 56–60",
+      "intro": "Agora o programa poderá escolher o que fazer conforme uma condição.",
+      "explanation": "if inicia uma decisão. elif testa outra condição quando a anterior falha. else atende os demais casos. not inverte um valor lógico e in verifica se um item aparece dentro de uma sequência.",
+      "commands": [
+        {
+          "n": 56,
+          "code": "if n > 0:",
+          "description": "inicia um bloco se a condição for verdadeira"
+        },
+        {
+          "n": 57,
+          "code": "elif n == 0:",
+          "description": "testa outra condição"
+        },
+        {
+          "n": 58,
+          "code": "else:",
+          "description": "executa nos demais casos"
+        },
+        {
+          "n": 59,
+          "code": "not True",
+          "description": "inverte o valor lógico"
+        },
+        {
+          "n": 60,
+          "code": "\"a\" in \"casa\"",
+          "description": "verifica se o caractere está dentro do texto"
+        }
+      ],
+      "exercise": {
+        "question": "Qual palavra inicia o bloco executado quando a condição do if é verdadeira?",
+        "options": [
+          "else",
+          "if",
+          "elif"
+        ],
+        "correct": 1,
+        "explanation": "if inicia a primeira condição. O bloco abaixo dela deve ter indentação."
+      }
+    },
+    {
+      "title": "Listas",
+      "range": "Comandos 61–75",
+      "intro": "Listas guardam vários valores em uma única variável e permitem alterar sua ordem e conteúdo.",
+      "explanation": "Uma lista usa colchetes. Os índices começam em zero. append() adiciona no final, insert() em uma posição, remove() retira por valor, pop() retira por posição (por padrão, o último).",
+      "commands": [
+        {
+          "n": 61,
+          "code": "lista = [3, 1, 2]",
+          "description": "cria uma lista"
+        },
+        {
+          "n": 62,
+          "code": "lista[0]",
+          "description": "acessa o primeiro item"
+        },
+        {
+          "n": 63,
+          "code": "lista[-1]",
+          "description": "acessa o último item"
+        },
+        {
+          "n": 64,
+          "code": "lista[0] = 9",
+          "description": "altera um item"
+        },
+        {
+          "n": 65,
+          "code": "lista.append(4)",
+          "description": "adiciona no final"
+        },
+        {
+          "n": 66,
+          "code": "lista.insert(0, 7)",
+          "description": "adiciona em uma posição"
+        },
+        {
+          "n": 67,
+          "code": "lista.extend([5, 6])",
+          "description": "adiciona vários itens"
+        },
+        {
+          "n": 68,
+          "code": "lista.remove(9)",
+          "description": "remove pelo valor"
+        },
+        {
+          "n": 69,
+          "code": "lista.pop()",
+          "description": "remove e devolve o último item"
+        },
+        {
+          "n": 70,
+          "code": "lista.sort()",
+          "description": "ordena a lista"
+        },
+        {
+          "n": 71,
+          "code": "lista.reverse()",
+          "description": "inverte a ordem atual"
+        },
+        {
+          "n": 72,
+          "code": "len(lista)",
+          "description": "conta itens"
+        },
+        {
+          "n": 73,
+          "code": "lista.index(4)",
+          "description": "encontra a posição de um valor"
+        },
+        {
+          "n": 74,
+          "code": "copia = lista.copy()",
+          "description": "faz uma cópia rasa da lista"
+        },
+        {
+          "n": 75,
+          "code": "lista.clear()",
+          "description": "remove todos os itens"
+        }
+      ],
+      "exercise": {
+        "question": "Qual método adiciona um item ao final de uma lista?",
+        "options": [
+          "append()",
+          "remove()",
+          "clear()"
+        ],
+        "correct": 0,
+        "explanation": "append(valor) coloca um novo item no final da lista."
+      }
+    },
+    {
+      "title": "Repetições",
+      "range": "Comandos 76–85",
+      "intro": "Repetições permitem executar instruções várias vezes sem escrever tudo novamente.",
+      "explanation": "for percorre uma sequência. range() produz uma sequência de números. while repete enquanto a condição for verdadeira. continue pula para a próxima volta e break encerra o laço.",
+      "commands": [
+        {
+          "n": 76,
+          "code": "for i in range(3):",
+          "description": "repete três vezes, com i igual a 0, 1 e 2"
+        },
+        {
+          "n": 77,
+          "code": "for i in range(1, 4):",
+          "description": "percorre 1, 2 e 3"
+        },
+        {
+          "n": 78,
+          "code": "for i in range(0, 10, 2):",
+          "description": "percorre 0, 2, 4, 6 e 8"
+        },
+        {
+          "n": 79,
+          "code": "for letra in \"oi\":",
+          "description": "percorre o texto letra por letra"
+        },
+        {
+          "n": 80,
+          "code": "for f in [\"Troia\", \"Red 2\"]:",
+          "description": "percorre cada item da lista"
+        },
+        {
+          "n": 81,
+          "code": "while n < 3:",
+          "description": "repete enquanto a condição for verdadeira"
+        },
+        {
+          "n": 82,
+          "code": "continue",
+          "description": "pula o restante da volta atual"
+        },
+        {
+          "n": 83,
+          "code": "break",
+          "description": "encerra o laço"
+        },
+        {
+          "n": 84,
+          "code": "for i, f in enumerate([\"a\", \"b\"]):",
+          "description": "percorre posição e item"
+        },
+        {
+          "n": 85,
+          "code": "for x, y in zip([1, 2], [3, 4]):",
+          "description": "percorre duas listas em pares"
+        }
+      ],
+      "exercise": {
+        "question": "Qual comando encerra imediatamente um laço?",
+        "options": [
+          "continue",
+          "break",
+          "range()"
+        ],
+        "correct": 1,
+        "explanation": "break encerra o laço. continue apenas pula para a próxima repetição."
+      }
+    },
+    {
+      "title": "Dicionários (fichas)",
+      "range": "Comandos 86–92",
+      "intro": "Dicionários guardam informações em pares de chave e valor, como uma ficha de cadastro.",
+      "explanation": "Dicionários usam chaves entre aspas e valores associados. Você acessa um campo pela chave. get() permite consultar uma chave sem provocar KeyError quando ela não existe.",
+      "commands": [
+        {
+          "n": 86,
+          "code": "ficha = {\"titulo\": \"Troia\"}",
+          "description": "cria uma ficha com chave e valor"
+        },
+        {
+          "n": 87,
+          "code": "ficha[\"titulo\"]",
+          "description": "acessa o valor da chave titulo"
+        },
+        {
+          "n": 88,
+          "code": "ficha['ano'] = 2004",
+          "description": "adiciona ou atualiza um campo"
+        },
+        {
+          "n": 89,
+          "code": "ficha.get(\"nota\")",
+          "description": "consulta uma chave sem erro se estiver ausente"
+        },
+        {
+          "n": 90,
+          "code": "ficha.keys()",
+          "description": "mostra as chaves"
+        },
+        {
+          "n": 91,
+          "code": "ficha.values()",
+          "description": "mostra os valores"
+        },
+        {
+          "n": 92,
+          "code": "del ficha[\"ano\"]",
+          "description": "apaga um campo"
+        }
+      ],
+      "exercise": {
+        "question": "Qual método consulta uma chave sem gerar erro se ela não existir?",
+        "options": [
+          "keys()",
+          "get()",
+          "values()"
+        ],
+        "correct": 1,
+        "explanation": "get('nota') retorna None por padrão quando a chave não está no dicionário."
+      }
+    },
+    {
+      "title": "Funções e extras",
+      "range": "Comandos 93–100",
+      "intro": "Nesta última aula você cria funções, importa ferramentas e trata erros.",
+      "explanation": "def cria uma função. Parâmetros recebem valores. return devolve um resultado. import carrega módulos. try e except permitem tratar erros esperados sem interromper o programa de forma inesperada.",
+      "commands": [
+        {
+          "n": 93,
+          "code": "def saudar(nome):",
+          "description": "define uma função com parâmetro"
+        },
+        {
+          "n": 94,
+          "code": "saudar(\"Ana\")",
+          "description": "chama a função passando um argumento"
+        },
+        {
+          "n": 95,
+          "code": "return n * 2",
+          "description": "devolve um resultado de dentro da função"
+        },
+        {
+          "n": 96,
+          "code": "import random",
+          "description": "importa o módulo random"
+        },
+        {
+          "n": 97,
+          "code": "random.randint(1, 6)",
+          "description": "sorteia um inteiro entre 1 e 6, inclusive"
+        },
+        {
+          "n": 98,
+          "code": "random.choice([\"a\", \"b\"])",
+          "description": "escolhe um item da sequência"
+        },
+        {
+          "n": 99,
+          "code": "try:",
+          "description": "inicia um bloco que pode gerar erro"
+        },
+        {
+          "n": 100,
+          "code": "except ZeroDivisionError:",
+          "description": "trata uma divisão por zero"
+        }
+      ],
+      "exercise": {
+        "question": "Qual palavra cria uma função em Python?",
+        "options": [
+          "return",
+          "def",
+          "import"
+        ],
+        "correct": 1,
+        "explanation": "def define uma função. return é usado dentro dela para devolver um resultado."
+      }
+    }
+  ]
+}
