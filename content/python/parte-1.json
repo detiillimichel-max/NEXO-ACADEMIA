@@ -1,7 +1,71 @@
 {
-  "course": "Python para iniciantes",
+  "course": "Python do absoluto zero",
   "part": "Parte 1",
-  "status": "em_preparacao",
-  "description": "Trilha em preparação. As aulas demonstrativas foram retiradas para dar lugar a material didático completo, com explicação, voz, PDF ilustrado, videoaula e exercícios.",
-  "lessons": []
+  "status": "publicada",
+  "description": "Primeira aula oficial: programação, linguagem Python, interpretador e primeiro programa com print().",
+  "lessons": [
+    {
+      "title": "O que é programação e seu primeiro programa",
+      "range": "Aula 01 • Fundamentos",
+      "intro": "Nesta aula você vai descobrir o que é programação, como o Python transforma instruções em ações e como escrever seu primeiro programa.",
+      "explanation": "Programar é escrever instruções claras e organizadas para o computador executar. Pense em uma receita: ela tem passos e uma ordem. Um programa funciona de forma parecida, mas as instruções são escritas numa linguagem que o computador consegue interpretar. Python é uma linguagem de programação conhecida por sua escrita legível. Nesta trilha usaremos Python 3. Você escreve o código; o interpretador Python lê e executa as instruções; então o resultado aparece na saída do programa. Nosso primeiro comando será print(), que mostra informações na tela. Em print(\"Olá, mundo!\"), print é a função, os parênteses delimitam o conteúdo e as aspas indicam que Olá, mundo! é um texto. As aspas não aparecem no resultado. Compare print(\"2 + 3\"), que mostra o texto 2 + 3, com print(2 + 3), que calcula e mostra 5. O computador não adivinha intenções: ele segue o que escrevemos, na ordem. Erros de digitação fazem parte do aprendizado; confira aspas e parênteses e tente novamente.",
+      "commands": [
+        {
+          "n": 1,
+          "code": "print(\"Olá, mundo!\")",
+          "description": "Mostra a mensagem Olá, mundo! na saída do programa."
+        },
+        {
+          "n": 2,
+          "code": "print(\"Estou aprendendo Python\")",
+          "description": "Mostra outra mensagem de texto."
+        },
+        {
+          "n": 3,
+          "code": "print(\"2 + 3\")",
+          "description": "Mostra os caracteres 2 + 3 porque estão entre aspas."
+        },
+        {
+          "n": 4,
+          "code": "print(2 + 3)",
+          "description": "Calcula a soma e mostra o resultado 5."
+        }
+      ],
+      "exercise": {
+        "question": "O que aparece na tela quando executamos print(4 + 6)?",
+        "options": [
+          "4 + 6",
+          "10",
+          "print(4 + 6)"
+        ],
+        "correct": 1,
+        "explanation": "Sem aspas, 4 + 6 é uma expressão matemática. O Python calcula a soma e print() mostra 10."
+      },
+      "video": {
+        "title": "Aula 001 — Primeiro programa .py (Trilha Dev)",
+        "url": "https://trilhadev.planejamento.mg.gov.br/main/python/aulas/001_primeiro_programa_py/",
+        "note": "Material educacional público da Trilha Dev do Governo de Minas Gerais. A página apresenta o primeiro programa, o uso de print() e uma atividade prática."
+      },
+      "objectives": [
+        "Explicar programação usando a comparação com uma receita.",
+        "Diferenciar código-fonte de resultado exibido.",
+        "Reconhecer Python como linguagem de programação.",
+        "Escrever e interpretar print(\"Olá, mundo!\")."
+      ],
+      "practice": [
+        "Escreva uma saudação com seu nome.",
+        "Crie uma segunda linha dizendo Estou aprendendo programação.",
+        "Preveja o resultado de print(10 + 5) antes de conferir.",
+        "Explique a diferença entre print(\"8 + 2\") e print(8 + 2)."
+      ],
+      "summary": [
+        "Programar é escrever instruções para o computador executar.",
+        "Python é uma linguagem de programação.",
+        "O interpretador Python lê e executa o código.",
+        "print() mostra informações na saída.",
+        "Textos ficam entre aspas; contas ficam sem aspas."
+      ],
+      "pdf": "material-aula-01.pdf"
+    }
+  ]
 }
