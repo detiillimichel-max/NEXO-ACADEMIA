@@ -1,0 +1,95 @@
+{
+  "title": "Trilha 1 — Python para iniciantes",
+  "description": "Biblioteca de videoaulas em sequência. Os títulos específicos e os materiais didáticos correspondentes serão validados antes de serem publicados.",
+  "lessons": [
+    {
+      "number": 0,
+      "title": "Aula 0 — Python para iniciantes",
+      "videoId": "NRFZFXT1JvM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/NRFZFXT1JvM",
+      "watchUrl": "https://www.youtube.com/watch?v=NRFZFXT1JvM",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 1,
+      "title": "Aula 1 — Python para iniciantes",
+      "videoId": "BXzKS1heLNU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/BXzKS1heLNU",
+      "watchUrl": "https://www.youtube.com/watch?v=BXzKS1heLNU",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 2,
+      "title": "Aula 2 — Python para iniciantes",
+      "videoId": "F6A5uGTZIhM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/F6A5uGTZIhM",
+      "watchUrl": "https://www.youtube.com/watch?v=F6A5uGTZIhM",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 3,
+      "title": "Aula 3 — Python para iniciantes",
+      "videoId": "CXwdRyCxM-g",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/CXwdRyCxM-g",
+      "watchUrl": "https://www.youtube.com/watch?v=CXwdRyCxM-g",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 4,
+      "title": "Aula 4 — Python para iniciantes",
+      "videoId": "t72JckahXfk",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/t72JckahXfk",
+      "watchUrl": "https://www.youtube.com/watch?v=t72JckahXfk",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 5,
+      "title": "Aula 5 — Python para iniciantes",
+      "videoId": "K8K5EBaxddU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/K8K5EBaxddU",
+      "watchUrl": "https://www.youtube.com/watch?v=K8K5EBaxddU",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 6,
+      "title": "Aula 6 — Python para iniciantes",
+      "videoId": "bdt5N8LaGBg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/bdt5N8LaGBg",
+      "watchUrl": "https://www.youtube.com/watch?v=bdt5N8LaGBg",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 7,
+      "title": "Aula 7 — Python para iniciantes",
+      "videoId": "9DVDs2wle5o",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/9DVDs2wle5o",
+      "watchUrl": "https://www.youtube.com/watch?v=9DVDs2wle5o",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 8,
+      "title": "Aula 8 — Python para iniciantes",
+      "videoId": "IbAqilmWKYw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/IbAqilmWKYw",
+      "watchUrl": "https://www.youtube.com/watch?v=IbAqilmWKYw",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    },
+    {
+      "number": 9,
+      "title": "Aula 9 — Python para iniciantes",
+      "videoId": "eSTIP37zgx0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eSTIP37zgx0",
+      "watchUrl": "https://www.youtube.com/watch?v=eSTIP37zgx0",
+      "materialStatus": "A apostila, a explicação e os exercícios desta aula serão preparados após a validação do conteúdo do vídeo."
+    }
+  ],
+  "complementary": [
+    {
+      "title": "Python do zero — Hashtag Programação",
+      "videoId": "GQpQha2Mfpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/GQpQha2Mfpg",
+      "watchUrl": "https://www.youtube.com/watch?v=GQpQha2Mfpg",
+      "note": "Vídeo complementar separado da sequência principal de aulas 0 a 9."
+    }
+  ]
+}

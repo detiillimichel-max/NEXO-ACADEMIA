@@ -58,3 +58,21 @@ function stopSpeech(){if("speechSynthesis"in window)window.speechSynthesis.cance
 function updateProgress(){const count=completed.size;$("#progress-text").textContent=count+" de "+course.lessons.length+" aulas";$("#progress-bar").style.width=(count/course.lessons.length*100)+"%";}
 function escapeHtml(value){return String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));}
 start();
+
+async function loadVideoLibrary(){
+ try{
+  const response=await fetch("./content/python/trilha-1-videos.json");
+  if(!response.ok)throw new Error("Biblioteca de vídeos indisponível");
+  const library=await response.json();
+  const section=document.createElement("section");
+  section.className="video-library";
+  section.innerHTML=`<div class="library-heading"><span class="lesson-kicker">BIBLIOTECA DE VÍDEOS</span><h2>Trilha 1 — Python para iniciantes</h2><p class="hint">Selecione uma aula. O vídeo será reproduzido aqui dentro do NEXO ACADEMIA.</p></div><div class="video-layout"><nav class="video-lesson-list" aria-label="Aulas em vídeo">${library.lessons.map((v,i)=>`<button class="video-choice ${i===0?"selected":""}" data-video="${i}"><strong>Aula ${v.number}</strong><span>Assistir videoaula</span></button>`).join("")}</nav><div class="video-stage"><div id="nexo-video-frame" class="video-frame"></div><h3 id="nexo-video-title"></h3><p id="nexo-video-status" class="hint"></p><a id="nexo-video-open" class="btn" target="_blank" rel="noopener noreferrer">Abrir no YouTube</a></div></div><div class="complementary"><h3>Material complementar</h3><p>${library.complementary[0].title}</p><p class="hint">${library.complementary[0].note}</p><button id="nexo-extra-play" class="btn primary">Assistir no aplicativo</button><div id="nexo-extra-frame"></div></div>`;
+  document.querySelector(".shell").appendChild(section);
+  function play(v,target){document.getElementById(target).innerHTML=`<iframe src="${v.embedUrl}" title="${v.title}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;}
+  function select(i){const v=library.lessons[i];section.querySelectorAll("[data-video]").forEach((b,n)=>b.classList.toggle("selected",n===i));play(v,"nexo-video-frame");document.getElementById("nexo-video-title").textContent=v.title;document.getElementById("nexo-video-status").textContent=v.materialStatus;document.getElementById("nexo-video-open").href=v.watchUrl;}
+  section.querySelectorAll("[data-video]").forEach(b=>b.addEventListener("click",()=>select(Number(b.dataset.video))));
+  select(0);
+  document.getElementById("nexo-extra-play").addEventListener("click",()=>play(library.complementary[0],"nexo-extra-frame"));
+ }catch(error){console.error(error);}
+}
+loadVideoLibrary();
