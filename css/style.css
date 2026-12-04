@@ -13,3 +13,13 @@
 .complementary h3{margin:0 0 10px}
 #nexo-extra-frame iframe{aspect-ratio:16/9;height:auto;border-radius:12px;margin-top:12px}
 @media(max-width:700px){.video-layout{grid-template-columns:1fr}.video-lesson-list{grid-template-columns:repeat(2,minmax(0,1fr))}.video-choice{font-size:.86rem}}
+
+.lesson-heading{margin-bottom:20px}.lesson-number{display:inline-block;margin:10px 0 0;padding:4px 10px;border-radius:8px;background:#20364c;color:var(--accent);font-weight:800}
+.lesson-section{margin:18px 0;padding:clamp(15px,3vw,22px);border:1px solid var(--line);border-radius:15px;background:#111d2e}
+.section-heading{display:flex;align-items:center;gap:12px;margin-bottom:14px}.section-heading>span{display:grid;place-items:center;flex:0 0 36px;height:36px;border-radius:11px;background:#20364c;color:var(--accent);font-weight:800}
+.section-heading h3{margin:0;font-size:1.05rem}.section-heading p{margin:2px 0 0;color:var(--muted);font-size:.82rem}
+.lesson-video-frame{width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#05080e}.lesson-video-frame iframe{display:block;width:100%;height:100%;border:0}
+.text-link{display:inline-block;margin-top:10px;color:var(--blue);font-size:.88rem}.pending-material{padding:13px;border:1px dashed #52657d;border-radius:10px;color:var(--muted);background:#0d1726}
+.exercise{margin:0;padding:0;border:0;background:transparent}.complementary-lesson{margin-top:24px;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.complementary-lesson h2{margin:5px 0}.complementary-lesson h3{margin:12px 0 4px}.hidden{display:none}
+@media(max-width:700px){.lesson-section{padding:14px}.lesson-video-frame{border-radius:9px}}
