@@ -52,7 +52,7 @@ function runPythonPractice(source){
  for(let i=0;i<lines.length;i++){
   const line=lines[i].trim();if(!line||line.startsWith("#"))continue;
   const m=line.match(/^print\(\s*(?:"([^"]*)"|'([^']*)'|(-?\d+(?:\.\d+)?\s*(?:[+*/-]\s*-?\d+(?:\.\d+)?)*))\s*\)$/);
-  if(!m){error="Linha "+(i+1)+": este laboratório inicial aceita print("texto") e contas numéricas simples dentro de print(). Confira aspas, parênteses e operadores.";break;}
+  if(!m){error="Linha "+(i+1)+": este laboratório aceita print com texto entre aspas ou contas numéricas simples. Confira aspas, parênteses e operadores.";break;}
   if(m[1]!==undefined||m[2]!==undefined)output.push(m[1]??m[2]);
   else{
    const expr=m[3].replace(/\s/g,"");
