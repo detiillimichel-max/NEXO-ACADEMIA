@@ -1,4 +1,4 @@
-const CACHE_NAME="nexo-academia-v3";
+const CACHE_NAME="nexo-academia-v4";
 const APP_FILES=["./","./index.html","./css/style.css","./js/app.js","./manifest.json","./content/python/parte-1.json","./content/python/trilha-1-videos.json"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE_NAME).then(c=>c.addAll(APP_FILES)));self.skipWaiting();});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)))));self.clients.claim();});
